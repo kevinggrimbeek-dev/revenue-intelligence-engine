@@ -1,5 +1,8 @@
 # Revenue Intelligence Engine
 
+**[Try the interactive browser demo](https://kevin-grimbeek-projects.ornatekiwi.chatgpt.site/revenue.html)**
+
+
 ## Overview
 
 The Revenue Intelligence Engine is a Python-based Revenue Operations system designed to detect revenue instability before churn occurs.
